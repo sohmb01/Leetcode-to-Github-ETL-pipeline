@@ -1,0 +1,7 @@
+{   
+    "leetcode_session": "your leetcode session",
+    "csrf_token": "your csrf token",
+    "githubToken": "your github token",
+    "githubRepo": "username/repo",
+    "username":"your leetcode username"
+}
