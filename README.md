@@ -36,7 +36,7 @@ LC_to_Github_ETL_Migration/
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/sohmb01/Leetcode-to-Github-ETL-pipeline.git
 cd LC_to_Github_ETL_Migration
 ```
 
